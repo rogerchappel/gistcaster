@@ -33,4 +33,4 @@ jobs:
           fi
 
       - name: Run release checks
-        run: npm run release:check
+        run: npm run ci:check
